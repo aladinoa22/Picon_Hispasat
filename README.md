@@ -1,8 +1,7 @@
-# 💀 Picons - Logótipos de Canais
+# 💀 Picons - MEO & NOS
 
-Repositório dedicado à partilha e atualização de **picons** (logótipos de canais de TV e rádio), com a minha identidade e assinatura da caveira, organizados por referência de serviço (*Service Reference*) ou nome de canal.
+Repositório dedicado à partilha e atualização de **picons** (logótipos de canais de TV e rádio) para **MEO** e **NOS** (Hispasat 30.0°W / Cabo), com a minha identidade e assinatura da caveira, organizados por referência de serviço (*Service Reference*).
 
-<!-- Se tiveres a imagem da tua caveira no repositório, substitui o bloco ASCII abaixo por: ![Caveira](caminho/para/caveira.png) -->
 ```text
      ______
   .-"      "-.
@@ -21,8 +20,9 @@ Repositório dedicado à partilha e atualização de **picons** (logótipos de c
 ```
 
 ## ☠️ Características
+* **Operadoras:** Cobertura completa de canais **MEO** e **NOS** (Satélite Hispasat 30W e Cabo).
 * **Identidade Única:** Picons com a minha marca da caveira, otimizados em alta definição (`.png`).
-* **Atualizações Regulares:** Adição constante de novos canais e atualização de logótipos antigos.
+* **Atualizações Regulares:** Adição constante de novos canais, mudanças de frequências e atualização de logótipos.
 * **Compatibilidade Total:** Pronto a usar em recetores **Enigma2** (OpenATV, OpenPLi, VTi, etc.), **Kodi**, **TVHeadend** e listas **IPTV**.
 
 ## 📥 Como instalar (Enigma2)
@@ -32,6 +32,6 @@ Repositório dedicado à partilha e atualização de **picons** (logótipos de c
 4. Reinicia a interface gráfica (GUI) da box para aplicar as alterações.
 
 ## 🤝 Contacto, Pedidos e Contribuições
-Falta algum canal ou há algum logótipo desatualizado?
+Falta algum canal da MEO ou NOS ou há algum logótipo desatualizado?
 * **Telegram:** Contacta-me diretamente através de [@aladinoa22](https://t.me) com o nome do canal e o respetivo *Service Reference* (ex.: `1_0_19_...`).
 * **GitHub:** Abre uma **Issue** ou envia um **Pull Request** com a imagem já formatada!
